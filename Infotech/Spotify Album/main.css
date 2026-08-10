@@ -1,0 +1,182 @@
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.top{
+            background-color: #1ed760;
+            margin: -8px;
+            margin-bottom: 5px;
+            height: 10%;
+        }
+body{ 
+            background-color: #121212;
+        }
+.container{
+    display: flex;
+    height: 84vh;
+    width: 100%;
+    gap: 5px;
+    
+}
+.item{
+    color: white;
+    box-shadow: 0px 0px 5px gray;
+    background-color:#181818 ;
+}
+.sidebar{
+    width: 20%;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 0px;
+    align-items: flex-start;
+    font-size: 30px;
+}
+.heading{
+    margin:0;
+    font-size:25px;
+    padding: 2px;
+    display:flex;
+    align-items:center;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+.heading:hover{
+    color:green;
+}
+.playlist span{
+    font-size: 25px ;
+    padding: 2px;
+}
+.playlist{
+    display: flex;
+    align-items: center;
+    height: 20%;
+    width: 95%;
+    gap: 0px;
+    text-align: center;
+   
+}
+.playlist:hover{
+    color:green;
+}
+.album{
+    width: 60%;
+    font-size: 30px;
+    margin: 0;
+    color: white;
+
+}
+.head{
+    font-size: 50px; 
+    text-align: center;
+}
+.song{
+    display: flex;
+    margin: 30px;
+    /* gap: 25px; */
+    /* border: green solid 2px; */
+    justify-content: space-evenly;
+
+}
+.s{
+    margin-bottom: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+    height: auto;
+    box-shadow: 0px 0px 5px grey;
+
+    /* border: white solid 2px; */
+}
+
+.s img{
+    width:75%;
+    height:auto;
+    object-fit:cover;
+}
+.s h3{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    margin:15px 0 5px;
+    color:white;
+}
+.material-symbols-outlined{
+    color: #1ed760 ;
+    padding: 2px;    
+}
+.material-symbols-outlined:hover{
+    color: green;
+    border-radius: 50%;
+}
+.s p{
+    font-size: 20px;
+    margin:0 0 15px;
+    color:gray;
+}
+.name{
+    display: flex;
+    height:20vh;
+    /* border: white solid 2px; */
+    color: white;
+    gap: 30px;
+    justify-content: space-between;
+    margin: 20px;
+}
+.n{
+    padding: 10px;
+    height: 95%;
+    width: 50%;
+    /* border: green solid 2px; */
+    font-size: 20px;
+    box-shadow: 0px 0px 2px grey;
+}
+
+.artist{
+    width: 20%;
+    padding: 2px;
+    margin: 0;
+}
+.artist span{
+    font-size: 30px;
+}
+
+
+.head2{
+    display: flex;
+    align-items: flex-start;
+    font-size: 50px;
+    margin: 20px;
+    margin-left: 5px;
+    /* padding:5px; */
+}
+.acc{
+    display: flex;
+    padding: 15px;
+    gap: 25px;
+    text-align: center;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.a{
+    display: flex;
+    align-items: flex-start;
+
+    font-size: 28px;
+    height: 50px;
+    width: 100%;
+    /* border: #1ed760 solid 2px; */
+}
+.a:hover{
+    color: green;
+}
+.back{
+    color: white;
+}
+.back:hover{
+    color: red;
+}

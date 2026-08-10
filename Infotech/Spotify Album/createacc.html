@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Spotify_CreatAcc</title>
+    <link rel="stylesheet" href="acc.css">
+</head>
+<body>
+    <div class="top">
+    <img class="logo" src="spotify.webp" alt="Logo" height="100px">
+    </div>
+    <br>
+    <p>
+      <span>Welcome to</span> <span class="name" >Spotify</span>  
+    </p>
+    
+    <div class="box">
+        <div class="innerbox">
+
+            <form class="form" action="/submit">
+                
+                <div>
+                    <label for="username">Username:</label> <br>
+                    <input type="text" id="username" class="textbox" placeholder="Enter Username">
+                </div>
+                <div>
+                    <label for="pass">Password:</label> <br>
+                    <input type="password" name="password"  class="textbox" placeholder="Enter password">
+                </div>
+
+                <div>
+                    <input type="radio" name="gender" id="male">
+                    <label for="gender">Male</label>
+
+                    <input type="radio" name="gender" id="female">
+                    <label for="gender">Female</label>
+                </div>
+                <div class="type" >
+                    <h3>Which type of song do you prefer</h3>
+                    <select name="genre" id="song">
+                        <option value="">Classical</option>
+                        
+                        <option value="">Hip-Hop</option>
+                        
+                        <option value="">Pop</option>
+                        
+                        <option value="">Rock</option>
+                    </select>
+
+                </div>
+
+                <div>
+                    <a href="Login.html">
+                        <button type="button">Back</button>
+                    </a>
+                    <a href="Login.html">
+                        <button type="button">Create</button>
+                    </a>
+                </div>
+
+                
+            </form>
+            
+        </div>
+        
+    </div>
+</body>
+</html>
